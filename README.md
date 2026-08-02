@@ -16,7 +16,7 @@ node index.js
 
 ## Live Demo
 
-[issue-list-manager.vercel.app](https://issue-list-manager.vercel.app)
+Currently offline (hosting deployment expired). Run locally using the steps above.
 
 ## Author
 
