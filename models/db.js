@@ -1,5 +1,5 @@
 const mongoose = require('mongoose')
-mongoose.connect('mongodb+srv://root:root@cluster0.sdcn2mg.mongodb.net/?retryWrites=true&w=majority');
+mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/issuetracker');
 mongoose.connection.on("connected", function(){
     console.log("Application is connected to Database");
 })
